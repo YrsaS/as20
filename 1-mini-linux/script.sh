@@ -2,7 +2,7 @@
 #
 # This is a script that prints information about your system
 #
-# Author:       Yrsa Svanström
+# Author:       Yrsa S
 # Last Update:  2026-12-15
 
 # Made for the course Applied Script @ FSH
