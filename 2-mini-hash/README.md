@@ -11,5 +11,5 @@ The hashes were tested with Crackstation before the length was decided.
 
 ## crack-hash.sh
 Based on a template
-Written in Bash and uses Hashcat
+Written in Bash and uses Hashcat.
 HASH_FILE= can be changed if needed. Worked during the test.
