@@ -1,4 +1,4 @@
-## MD5 Hash Cracking
+## MD5 Hash Tool 
 Written in Python and generates MD5 hashes.
 Uses hashlib and secrets
 ## Password Policy 
