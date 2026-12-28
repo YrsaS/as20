@@ -1,6 +1,13 @@
-## MD5 Hash Tools 
+## MD5 Hash Tools
+
+## safe-hash.py
+Based on a template.
 Written in Python and generates MD5 hashes.
-Uses hashlib and secrets
+Uses hashlib and secrets.
 ## Password Policy 
 11 characters [0-9]
 The hashes were tested with Crackstation before the length was decided.
+
+## crack-hash.sh
+Based on a template
+Written in Bash and uses Hashcat
