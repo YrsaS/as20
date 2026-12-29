@@ -6,6 +6,7 @@ Written in Bash. Based on a template.
 
 ## How to use:
 Allow execution with: chmod -x script.sh
+
 Run with: ./script.sh
 
 
