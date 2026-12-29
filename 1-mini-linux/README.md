@@ -1,6 +1,7 @@
 ## Linux Recon Script
-Purpose: Collect and print information about a Linux system
-Written in Bash. Basede on a template.
+Purpose: Collect and print information about a Linux system.
+
+Written in Bash. Based on a template.
 
 
 ## How to use:
