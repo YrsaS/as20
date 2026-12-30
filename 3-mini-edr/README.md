@@ -16,6 +16,5 @@ python .\av-test.py
 
 
 ## Result
-
-[screenshot] (dump.png)
+[screenshot](dump.png)
 
